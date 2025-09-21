@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario con Validaciones</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="validaciones.js" defer></script>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Formulario de Registro</h2>
+    <form id="formulario" onsubmit="return validarFormulario()">
+      
+      <label>Nombre:</label>
+      <input type="text" id="nombre" placeholder="Ingrese su nombre">
+
+      <label>Correo:</label>
+      <input type="text" id="email" placeholder="Ingrese su correo">
+
+      <label>Contraseña:</label>
+      <input type="password" id="contrasena" placeholder="Ingrese su contraseña">
+
+      <label>Género:</label>
+      <div class="radio-group">
+        <input type="radio" name="genero" value="Masculino" id="masc"> Masculino
+        <input type="radio" name="genero" value="Femenino" id="fem"> Femenino
+      </div>
+
+      <input type="checkbox" id="terminos"> Acepto los términos y condiciones
+
+      <input type="submit" value="Enviar">
+    </form>
+  </div>
+</body>
+</html>
